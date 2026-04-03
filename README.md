@@ -24,6 +24,6 @@ Features
 
 Run "ATMSystem.java" in Eclipse.
 
-👩‍💻Author
+Author
 
 Jahnavi
